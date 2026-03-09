@@ -8,11 +8,11 @@
 		<version>4.0.2</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.example</groupId>
-	<artifactId>ianes</artifactId>
+	<groupId>com.pbe</groupId>
+	<artifactId>mecanica</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ianes</name>
-	<description>projeto spring boot</description>
+	<name>mecanica</name>
+	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
 		<license/>
